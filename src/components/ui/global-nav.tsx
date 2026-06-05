@@ -11,28 +11,34 @@ function GlobalNav() {
       <div className="mx-auto flex max-w-7xl items-center justify-between">
         <div className="flex items-center gap-x-8">
           <Link href="/" className="flex items-center gap-2">
-            <span className="text-xl font-bold tracking-tight text-slate-900 hover:text-indigo-600 transition-colors">
-              Next 16
+            <span className="text-xl font-bold tracking-tight text-slate-950 transition-colors hover:text-emerald-700">
+              LedgerOps
             </span>
           </Link>
           <div className="hidden md:flex gap-x-6 text-sm font-medium text-slate-600">
-            <Link href="/example" className="hover:text-indigo-600 transition-colors">
-              Example
-            </Link>
+            <a href="#overview" className="transition-colors hover:text-slate-950">
+              Overview
+            </a>
+            <a href="#transactions" className="transition-colors hover:text-slate-950">
+              Transactions
+            </a>
+            <a href="#risk" className="transition-colors hover:text-slate-950">
+              Risk
+            </a>
           </div>
         </div>
 
         <div className="flex items-center gap-x-4">
           <a
-            className="hidden md:flex items-center gap-x-1 text-sm font-medium text-slate-600 hover:text-slate-900 transition-colors"
-            href="https://github.com/bysxx/next-ts-template-tailwind"
+            className="hidden items-center gap-x-1 text-sm font-medium text-slate-600 transition-colors hover:text-slate-900 md:flex"
+            href="https://github.com/gabriel/fintech-transaction-dashboard"
             target="_blank"
             rel="noreferrer"
           >
-            GitHub
+            Repository
           </a>
 
-          <div className="h-4 w-px bg-slate-200 hidden md:block" />
+          <div className="hidden h-4 w-px bg-slate-200 md:block" />
 
           {session?.user ? (
             <div className="flex items-center gap-x-4">
@@ -40,7 +46,7 @@ function GlobalNav() {
               <button
                 type="button"
                 onClick={() => signOut()}
-                className="rounded-full bg-indigo-50 px-4 py-1.5 text-sm font-medium text-indigo-600 hover:bg-indigo-100 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600"
+                className="rounded-full bg-emerald-50 px-4 py-1.5 text-sm font-medium text-emerald-700 transition-colors hover:bg-emerald-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-700"
               >
                 Logout
               </button>
@@ -49,9 +55,9 @@ function GlobalNav() {
             <button
               type="button"
               onClick={() => signIn("kakao")}
-              className="rounded-full bg-indigo-600 px-4 py-1.5 text-sm font-medium text-white hover:bg-indigo-500 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600"
+              className="rounded-full bg-slate-950 px-4 py-1.5 text-sm font-medium text-white transition-colors hover:bg-slate-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-slate-900"
             >
-              Login
+              Sign in
             </button>
           )}
         </div>

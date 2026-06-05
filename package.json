@@ -1,11 +1,11 @@
 {
-  "name": "next-ts-template-fullstack-bysxx",
+  "name": "fintech-transaction-dashboard",
   "version": "0.1.0",
-  "description": "Fullstack Next.js + TypeScript Template",
-  "author": "bysxx <0415white@gmail.com>",
+  "description": "A fintech dashboard for transaction monitoring, account health, and payment operations.",
+  "author": "gabriel",
   "repository": {
     "type": "git",
-    "url": "https://github.com/bysxx/next13-ts-template-fullstack"
+    "url": "https://github.com/gabriel/fintech-transaction-dashboard"
   },
   "license": "MIT",
   "scripts": {

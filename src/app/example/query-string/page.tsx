@@ -1,8 +1,6 @@
 import { Suspense } from "react";
 
-async function QueryStringContent(props: {
-  searchParams?: Promise<{ [key: string]: string | string[] | undefined }>;
-}) {
+async function QueryStringContent(props: { searchParams?: Promise<{ [key: string]: string | string[] | undefined }> }) {
   const searchParams = await props.searchParams;
 
   if (!searchParams) return null;
@@ -13,8 +11,7 @@ async function QueryStringContent(props: {
       <ul className="flex flex-col gap-y-4">
         {Object.entries(searchParams).map(([key, value]) => (
           <li key={key}>
-            <strong>{key}</strong>:{" "}
-            {Array.isArray(value) ? value.join(", ") : value}
+            <strong>{key}</strong>: {Array.isArray(value) ? value.join(", ") : value}
           </li>
         ))}
       </ul>
